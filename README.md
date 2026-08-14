@@ -1,30 +1,31 @@
 # Flow
 
-A  mini game about Joined Together developed for GMTK Game Jam 2021, inspired by Craig Reynolds’ Boids Algorithm.
+[简体中文](README.zh-CN.md)
 
-When developing this game, a friend happened to organize another small Game Jam, whose theme was "Cold and Warm", so I merged two themes and joined both sides by the way. Thanks to the bionics effect of the algorithm, I got  very wonderful movement curves.
+Stay connected while the flock keeps moving.
 
-The point to play this game is that when you heat the object which named the FLOW, it becomes more active (faster,redder, and stronger centripetal force). Part of this idea comes from the imagination of thermodynamics. And when more active FLOWs gather together, the power of the whole group will become stronger and then you can lead them to beat the enemies.
+![Flow cover](docs/cover.png)
 
-This is  the only sketch I have "finished" at the moment. As a sketch produced in 48 hours, I am personally a bit satisfied with its creativity and completion, but it is also a pity that I failed to realize more of my ideas for it in time.Maybe in the future there will be a chance to make better game mechanics based on it.
+## What it includes
 
-You can play it online at itch.io, or download it for a better playing experience.
+- GMTK 2021.
+- Boids motion.
+- Game jam build.
 
-## To play online
-https://umbra-onovich.itch.io/flow
+## Getting started
 
-## To download
-Mac： https://pan.baidu.com/s/1N1hhtpjxIBdyyrQ_IUcikQ
-with the password "engt " 
+Clone the repository, then open its root directory as a project from Unity Hub.
 
-Win： https://pan.baidu.com/s/1sEV-CA4yZZw7pqVDW2MSwQ
-with the password" mav3"
+## Repository map
 
-## Preview video
-https://www.bilibili.com/video/BV1Ro4y1y7MQ/
+- `Assets/` — Unity scripts, scenes, packages, and authored assets.
+- `Packages/` — Unity package dependencies.
+- `ProjectSettings/` — Unity project configuration.
 
-## Screenshots
-![](https://github.com/onovich/Flow/blob/main/Assets/Graphics/sample/sampleTitle.png)
-![](https://github.com/onovich/Flow/blob/main/Assets/Graphics/sample/sample1.png)
-![](https://github.com/onovich/Flow/blob/main/Assets/Graphics/sample/sample2.GIF)
-![](https://github.com/onovich/Flow/blob/main/Assets/Graphics/sample/sample3.GIF)
+## Status
+
+The repository contains the implementation and project material described above. Automated tests are included; compatibility still depends on the target runtime, editor, or platform.
+
+## License
+
+No open-source license is currently included in this repository.
