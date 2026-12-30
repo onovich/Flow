@@ -334,20 +334,20 @@ public class Bird : Character
 
         }
 
-        if (hitAllNum == 0)
-        {
-            ab.flee = (directpos- beepos)* setting.fleeWeight;
-        }
-        else
-        {
+        // if (hitAllNum == 0)
+        // {
+            // ab.flee = (directpos- beepos)* setting.fleeWeight;
+        // }
+        // else
+        // {
             ab.flee = (SteerTowards(rightWay(wrongWay)))*setting.fleeWeight;
 
-        }
+        // }
 
         ///***///
         ab.playerGuider = (playerPos - beepos)*setting.playerGuideWeight * (heat+ setting.PlayerGuidMin) * setting.PlayerGuideScaleFromeHeat;
         ab.gather = (SteerTowards(AvOfAll(birds))- beepos)* setting.gatherWeight;
-        ab.fixedDirector = (SteerTowards(AvOfAll(directors)))* setting.fixedWeight;
+        ab.fixedDirector = SteerTowards(AvOfAll(directors))* setting.fixedWeight;
         ///***///
 
         if (setting.ifHasPlayer)
